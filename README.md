@@ -112,6 +112,7 @@ Use external providers to deliver training, run audits, perform user testing and
 - [eslint-plugin-jsx-a11y](https://github.com/evcohen/eslint-plugin-jsx-a11y) - Static AST checker for accessibility rules on JSX elements.
 - [react-a11y](https://github.com/reactjs/react-a11y) - Warns about potential accessibility issues with your React elements.
 - [Accessibility Insights](https://accessibilityinsights.io/) - Solve accessibility issues before they reach your customers
+- [PageGuard](https://pageguard.org) - Free website health scanner with ADA/WCAG accessibility checking, SEO, and performance auditing in one scan
 - [Twitter Image Descriptions Stats](https://tweet-a11y-stats.glitch.me/stats) - Check your Twitter images have alternative text descriptions
 - [Check the Accessibility of a PDF Document](http://checkers.eiii.eu/en/pdfcheck/)
 - [PDF Accessibility Checker (PAC 3)](https://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html)
